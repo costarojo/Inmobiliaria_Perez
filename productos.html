@@ -1,21 +1,231 @@
-<!DOCTYPE html> 
-<html lang="es"> 
-<head> 
-<meta charset="UTF-8"> 
-<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-<title - Inmobiliaria Hogar</title> 
-<link rel="stylesheet" href="css/estilos.css"> 
-</head> 
-<body> 
-<header><h1>Nuestros inmuebles</h1> 
-<nav><a href="index.html">Inicio</a> <a href="productos.html">Inmuebles</a> <a href="clientes.html">Clientes</a> <a href="pedidos.html">Solicitudes</a></nav></header> 
-<main> 
-<section class="inmuebles"> 
-<article class="casa"><h3>Piso en A Coruña</h3><p>3 habitaciones, 2 baños y garaje.</p><strong>180.000 €</strong></article> 
-<article class="casa"><h3>Casa en Oleiros</h3><p>4 habitaciones, jardín y terraza.</p><strong>320.000 €</strong></article> 
-<article class="casa"><h3>Apartamento en Sada</h3><p>2 habitaciones con vistas al mar.</p><strong>145.000 €</strong></article> 
-</section> 
-</main> 
-<script src="js/app.js"></script> 
-</body> 
-</html> 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inmuebles - Inmobiliaria Hogar</title>
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .inmueble {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+            transition: transform 0.3s;
+        }
+
+        .inmueble:hover {
+            transform: translateY(-5px);
+        }
+
+        .inmueble img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .contenido {
+            padding: 20px;
+        }
+
+        .contenido h3 {
+            color: #24476b;
+            margin-top: 0;
+            font-size: 21px;
+        }
+
+        .ubicacion {
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .caracteristicas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+
+        .precio {
+            display: block;
+            color: #24476b;
+            font-size: 23px;
+            font-weight: bold;
+            margin: 18px 0;
+        }
+
+        .boton {
+            display: block;
+            text-align: center;
+            background: #24476b;
+            color: white;
+            padding: 12px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .boton:hover {
+            background: #18334f;
+        }
+
+        .titulo-galeria {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .descripcion-galeria {
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Inmobiliaria Hogar</h1>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Inmuebles</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="pedidos.html">Solicitudes</a>
+    </nav>
+</header>
+
+<main>
+
+    <h2 class="titulo-galeria">Nuestros inmuebles</h2>
+
+    <p class="descripcion-galeria">
+        Descubre nuestra selección de viviendas disponibles.
+    </p>
+
+    <section class="galeria">
+
+        <!-- INMUEBLE 1 -->
+        <article class="inmueble">
+
+            <img
+                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80"
+                alt="Vivienda residencial en A Coruña"
+            >
+
+            <div class="contenido">
+
+                <h3>Piso en A Coruña</h3>
+
+                <p class="ubicacion">A Coruña, Galicia</p>
+
+                <div class="caracteristicas">
+                    <span>3 habitaciones</span>
+                    <span>2 baños</span>
+                    <span>Garaje</span>
+                </div>
+
+                <p>
+                    Piso amplio y luminoso, ideal para familias.
+                    Dispone de tres habitaciones, dos baños y plaza de garaje.
+                </p>
+
+                <span class="precio">180.000 €</span>
+
+                <a href="pedidos.html" class="boton">
+                    Solicitar información
+                </a>
+
+            </div>
+        </article>
+
+
+        <!-- INMUEBLE 2 -->
+        <article class="inmueble">
+
+            <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80"
+                alt="Casa residencial con jardín en Oleiros"
+            >
+
+            <div class="contenido">
+
+                <h3>Casa en Oleiros</h3>
+
+                <p class="ubicacion">Oleiros, A Coruña</p>
+
+                <div class="caracteristicas">
+                    <span>4 habitaciones</span>
+                    <span>Jardín</span>
+                    <span>Terraza</span>
+                </div>
+
+                <p>
+                    Vivienda independiente con cuatro habitaciones,
+                    jardín privado y terraza exterior.
+                </p>
+
+                <span class="precio">320.000 €</span>
+
+                <a href="pedidos.html" class="boton">
+                    Solicitar información
+                </a>
+
+            </div>
+        </article>
+
+
+        <!-- INMUEBLE 3 -->
+        <article class="inmueble">
+
+            <img
+                src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=80"
+                alt="Apartamento moderno con vistas al mar en Sada"
+            >
+
+            <div class="contenido">
+
+                <h3>Apartamento en Sada</h3>
+
+                <p class="ubicacion">Sada, A Coruña</p>
+
+                <div class="caracteristicas">
+                    <span>2 habitaciones</span>
+                    <span>Vistas al mar</span>
+                </div>
+
+                <p>
+                    Apartamento de dos habitaciones con vistas al mar,
+                    ideal como vivienda habitual o segunda residencia.
+                </p>
+
+                <span class="precio">145.000 €</span>
+
+                <a href="pedidos.html" class="boton">
+                    Solicitar información
+                </a>
+
+            </div>
+        </article>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Inmobiliaria Hogar - Todos los derechos reservados</p>
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
