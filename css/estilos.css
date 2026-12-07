@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; color: #333; } 
+header { background: #24476b; color: white; padding: 25px; text-align: center; } 
+nav { margin-top: 15px; } 
+nav a { color: white; text-decoration: none; margin: 10px; } 
+main { max-width: 900px; margin: 40px auto; padding: 20px; background: white; border-radius: 8px; } 
+h2 { color: #24476b; } 
+.boton, button { display: inline-block; background: #24476b; color: white; padding: 12px 20px; border: 0; border-radius: 5px; cursor: pointer; text-decoration: none; } 
+.inmuebles { display: flex; flex-wrap: wrap; gap: 20px; } 
+.casa { flex: 1 1 220px; padding: 20px; background: #eef2f6; border-radius: 8px; } 
+input, select, textarea { display: block; width: 100 12px; margin: 12px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; } 
+footer { text-align: center; padding: 20px; color: #666; } 
+@media (max-width: 600px) { .inmuebles { flex-direction: column; } nav a { display: inline-block; margin: 6px; } } 
